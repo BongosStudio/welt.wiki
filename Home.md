@@ -1,0 +1,1 @@
+Welcome to Welt's wiki. This will be worked on soon&trade;
